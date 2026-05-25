@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jyQHy7Dz8x8=",
+  "success": true,
+  "projectFilePath": "Z:\\Lab Activities\\C#\\Banking Application\\Banking Application\\Banking Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\UT011351\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
